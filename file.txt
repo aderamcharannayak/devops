@@ -1,0 +1,15 @@
+<html>
+<head>
+<title> Registration form </title>
+</head>
+<body>
+<input type : "text"; id:"fname">First Name<br><br>
+<input type : "text"; id:"mname">middle Name<br><br>
+<input type : "text"; id:"lname">last Name<br><br>
+<input type : "text"; id:"address">Address<br><br>
+<input type : "text"; id:"email">Email<br><br>
+<input type : "text"; id:"password">password<br><br>
+<input type : "text"; id:"password">Retype password<br><br>
+<input type : "button"; id:"submit">Submit<br><br>
+</body>
+</html>
